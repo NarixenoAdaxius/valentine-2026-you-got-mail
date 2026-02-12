@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="opetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffb088"/>
+      <stop offset="100%" style="stop-color:#ff7f50"/>
+    </linearGradient>
+    <radialGradient id="ocenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffd700"/>
+      <stop offset="100%" style="stop-color:#ffb347"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="24" cy="12" rx="6" ry="10" fill="url(#opetal)" transform="rotate(0 24 24)"/>
+  <ellipse cx="24" cy="12" rx="6" ry="10" fill="url(#opetal)" transform="rotate(72 24 24)"/>
+  <ellipse cx="24" cy="12" rx="6" ry="10" fill="url(#opetal)" transform="rotate(144 24 24)"/>
+  <ellipse cx="24" cy="12" rx="6" ry="10" fill="url(#opetal)" transform="rotate(216 24 24)"/>
+  <ellipse cx="24" cy="12" rx="6" ry="10" fill="url(#opetal)" transform="rotate(288 24 24)"/>
+  <circle cx="24" cy="24" r="5" fill="url(#ocenter)"/>
+</svg>
